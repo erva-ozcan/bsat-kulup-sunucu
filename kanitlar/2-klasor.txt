@@ -1,0 +1,2 @@
+drwxrwxr-x 2 acer kulup 4096 Dec  5 20:11 /srv/kulup
+kulup:x:1001:acer
