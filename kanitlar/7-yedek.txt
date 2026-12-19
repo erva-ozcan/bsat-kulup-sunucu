@@ -1,0 +1,7 @@
+=== YEDEK DOSYASI ===
+total 4.0K
+-rw-r--r-- 1 acer acer 471 Dec 19 22:50 kulup-2026-12-19.tar.gz
+
+=== ARŞİV İÇERİĞİ ===
+srv/kulup/
+srv/kulup/index.html
